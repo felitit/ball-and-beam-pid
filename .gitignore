@@ -1,0 +1,59 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+secrets.h
+config_local.*
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*serviceAccount*.json
+google-services.json
+GoogleService-Info.plist
+
+# OS and editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.log
+
+# Build and dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.pio/
+*.o
+*.elf
+*.bin
+
+# Local tool configuration
+CLAUDE.md
+.claude/
+.cursorrules
+.cursor/
+.superpowers/
+graphify-out/
+
+# Bench data and raw media
+data/
+vids/
+
+# Generated CAD output (STL and 3MF are committed, the rest can be rebuilt)
+*.step
+mechanical/out/gorsel/
+mechanical/out/_yedek*/
+mechanical/modeller_3.taraf/
+mechanical/out/kilavuz/*
+!mechanical/out/kilavuz/MONTAJ_KILAVUZU.pdf
+mechanical/out/bambu/BASKI_TAKIP*.xlsx

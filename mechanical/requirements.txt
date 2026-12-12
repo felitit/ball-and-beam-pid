@@ -1,0 +1,7 @@
+cadquery==2.8.0
+pywin32; sys_platform == "win32"
+numpy>=2.5
+Pillow>=13.0
+matplotlib>=3.11
+pytest>=9.2
+openpyxl>=3.1
